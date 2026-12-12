@@ -8,7 +8,7 @@ nocolor='\033[0m'
 # ---------- Настройки ----------
 mesasrc="https://github.com/DiskDVD/MesaA8XX.git"
 branch="A8XX"
-srcfolder="a810-perf"
+srcfolder="a810-new"
 driver_name="A8XX-Y"
 ndkver="android-ndk-r29"
 sdkver="34"
